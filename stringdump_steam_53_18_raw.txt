@@ -425,6 +425,7 @@ e
 a
 l
 o
+d
 g
 n
 DebugCreate
@@ -1219,9 +1220,11 @@ reunion
 Reunion
 death
 reunited
+Reunion/
 crime
 ProdViol
 Death/You
+Death/
 violation
 ExpViol
 production
@@ -1258,28 +1261,45 @@ snatching
 performance
 drinking
 kidnapping
+Performance/
 a poem
 Performance
+Sermon/
 give
 name
 dance
 refuse
+RefusedID/
 identity
+SelfID/
+YieldDemand/
 fight
 demand
 submission
+Escalation/
 succession
 conflict
+Attack/
+Beast/
+Group/
 leader
 presence
+NoTribute/
 peace
 tribute
+Tribute/
 claim
 harassment
+Peace/
+NoPeace/
+Leave/
 refugees
+Harass/
 withdrawal
+Abandon/
 insurrection
 flight
+Flee/
 revolution
 Overthrow
 Insurrection
@@ -1288,18 +1308,26 @@ crushed
 defeat
 failure
 Failed
+Reclaimed/
 founding
 Crushed
 reclaim
+Founding/
 army
+Founded/
+Reclaiming/
+Invasion/
 occupation
 march
 invasion
 kidnap
 Abduction/You
+Occupation/
 abduction
 location
 No Artifact/
+Abduction/
+Artifact/
 Guided by 
 Rescue 
 Done: 
@@ -1480,7 +1508,6 @@ h
 X
 x
 D
-d
 T
 t
  N
@@ -20830,6 +20857,7 @@ error object is not a string
 nil
 false
 reopen
+Lua
 object length is not an integer
 =stdin
 cannot %s %s
@@ -20885,7 +20913,6 @@ _ENV
 upvalue
 integer index
 field
-Lua
 main
 local
 constant
