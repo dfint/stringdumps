@@ -397,37 +397,11 @@ Click now to open to this mod folder.
 Welcome to the arena!  Here you can test mods or just play around.
 Select a game type to begin!
 NULL UNIT! WHY?
-P!
-p!
-P'
-P3
-p3
-P9
-PE
-`E
-pE
-PW
-`W
-pW
-P]
- c
-`t
-pt
-0z
-Pz
-`z
 [DEBUG] 
 [INFO] 
 [WARNING] 
 [ERROR] 
-y
-e
-a
-l
-o
 d
-g
-n
 DebugCreate
 +0x%llX
 (%u): 
@@ -1467,50 +1441,9 @@ torn
  splatters over the 
  is sucked out of the wound!
  pours over the 
-I
-M
-J
-K
-C
-c
-A
-L
-B
-b
-R
-r
-j
 Z
-z
-F
-f
-V
-v
-N
-Q
-q
-i
-Y
-E
-U
-u
-m
-S
-k
-G
-W
-w
-O
-P
-p
-H
-h
-X
-x
-D
-T
-t
  N
+P
 General
 World
 Life changes
@@ -1796,6 +1729,7 @@ Child:
 Lover: 
  lovers
 Spouse: 
+x
  Old
  Year
 Personality
@@ -2738,6 +2672,7 @@ euphoric
 guide
 manual
 This is an untitled
+a
 an
 Making anvils
 Making weapons
@@ -4218,9 +4153,11 @@ Invader death aversion (seven deaths)
 Invader death aversion (eight deaths)
 Invader death aversion (five deaths)
 Invader death aversion (six deaths)
+F
 prefs/init.txt.partial
 [SOUND:
 NO
+S
 [MUSIC_VOLUME:
 [AMBIENCE_VOLUME:
 YES
@@ -4443,6 +4380,7 @@ Delete
 File
 Reclaim Fortress
 Dwarf Fortress uses FMOD by Firelight Technologies
+v
 Clicking delete will instantly delete!
 Don't click it unless you're sure you want to delete it.
 Unknown Type Error
@@ -5089,6 +5027,7 @@ valuing harmony
 had a distrustful nature and refused to listen
 was a natural loner and refused to listen
 FIRED_MAT
+N
 DEFAULT
 bad variant access
 Tomb
@@ -5850,6 +5789,7 @@ tomb
  created.
 table
 chair
+y
 bed
 Trade Information:
 Accepted petition:
@@ -8281,6 +8221,7 @@ There
  grotesque
  crude
  refined
+n
  understated
  delicate
  elaborate
@@ -8929,6 +8870,7 @@ FMOD: Failed to play sound
 [loadSound]: 
 major
 natural minor
+b
 myxolydian
 Composer generated a chord: 
 harmonic minor
@@ -11462,6 +11404,7 @@ yourself
 were 
 my
 myself
+I
 reward
 rewards
 rewarding
@@ -12630,6 +12573,7 @@ I have no shame.
 There will be no sympathy from me.
 I bow to no one.
 I can keep it together.
+A
  sermon 
 a sermon
  preached 
@@ -13677,6 +13621,7 @@ UNUSED_17_06
 UNUSED_17_05
 UNUSED_17_04
 UNUSED_17_03
+f
 HAS_ANY_GRASP
 HAS_ANY_LOCAL_POPS_PRODUCE_HEROES
 HAS_ANY_OUTSIDER_CONTROLLABLE
@@ -18606,9 +18551,13 @@ YELLOW
 SIMPLE
 Unrecognized Shape Token: 
 GRAY
+r
+g
+h
 RGB
 ADJ
 Unrecognized Colored Pattern Token: 
+C
 Hillocks
 attempted to play a sweetened footstep too quickly.
 medium
@@ -19114,6 +19063,7 @@ Gui
 WNW
 NNW
 WSW
+W
 Unsteady
 Suck Blood
 Release
@@ -19130,6 +19080,7 @@ You raise the bucket.
 You lower the bucket.
 SSE
 SSW
+E
 ESE
 NNE
 ENE
@@ -19761,6 +19712,7 @@ TEXT not supported on windows
 Crashed before main menu. Yikes!
 INIT FAILED!
 SDL_MOUSE_RELATIVE_SCALING
+U
 crashlogs
 EMERGENCY: Unknown case in async_wait
 SDL initialization failure
@@ -19808,6 +19760,7 @@ REPEAT_FAST
 REPEAT_BROKEN
 Loading bindings from 
 [MOUSEWHEEL:*:*]
+X
 SDL+
 list too long
 RELIGION_SPHERE
@@ -19874,6 +19827,7 @@ fr
 fl
 gr
 gl
+k
 kr
 kl
 tr
@@ -19883,6 +19837,7 @@ thl
 ch
 chr
 chl
+l
 str
 stl
 sh
@@ -19890,6 +19845,9 @@ shr
 shl
 sr
 sl
+t
+o
+u
 br
 bl
 dl
@@ -19898,6 +19856,7 @@ dl
 : DEMAND_MAX negative, set to 0
 : DEMAND_MAX exceeds 100, capped
 Unrecognized Entity Token: 
+i
 : REQUIRED_BEDROOM negative, set to 0
 : REQUIRED_BEDROOM exceeds 1000000, capped
 : REQUIRED_DINING negative, set to 0
@@ -19943,9 +19902,12 @@ nk
 ld
 rsn
 *** Error(s) finalizing the entity 
+p
 pl
+j
 jr
 jl
+m
 ng
 rb
 ringleader
@@ -20405,6 +20367,7 @@ backpack
 limb/body 
 cast
 splint
+e
 coffer
 boxe
 bag
@@ -20938,6 +20901,7 @@ invalid format
 xX
 eE
 pP
+w
 too many arguments
 cannot open file '%s' (%s)
 default %s file is closed
@@ -27062,7 +27026,10 @@ Rightbracket
 Backslash
 Underscore
 Caret
+c
 Backquote
+z
+q
 Numpad 1
 Numpad 0
 Numpad 3
@@ -34987,10 +34954,17 @@ file error
 stream error
 data error
 need dictionary
-]G
+B
+D
+G
+H
+J
+L
+M
+O
+R
+Q
 /C
-\C
- F
 C:\Users\tarna\Desktop\dwarves\x64\Release\Dwarf Fortress.pdb
 GCTL
 .00cfg
@@ -35000,530 +34974,4 @@ GCTL
 .data
 .bss
 .pdata
-'tI
-'dH
-'4G
-(x-
- 4i
-y(
-'ty
-'dx
-'4w
-'tC
-'dB
-'4A
-#t1
-#d0
-*h%
-&tU
-&dT
-&4R
-'t=
-'d;
-'tH
-'dG
-'4F
-'t]
-)t+
-)d*
-"tG
-"dF
-"4E
-'h9
-*hL
-'t;
-'d:
-Py#
-1tJ
-*dI
-'t?
-'d>
-'tL
-'dK
-'4J
-(tJ
-(dI
-(4H
-.x*
-*h+
-&t`
-&d_
-V04
-d5(
-&tC
-&dB
-&4A
-Pe+
-'tB
-'dA
-b7,
-*h)
-&t]
-`l,
-sl,
-V5.
-`F1
-fF1
-TT1
-P97
-#t3
-#d2
-*h3
-&tq
-&dp
-&4o
-P88
-pB8
-0i8
-'hT
-G8;
-o_<
-p`<
-Za<
-pf<
-`g<
- d+
- F=
-/F=
-PI=
-ZI=
-2Q=
- Z=
-eZ=
-!c=
-Lc=
- g=
-eg=
-0j=
-uj=
-Pn=
- p=
-ap=
-1t=
-pw=
-N|=
-RJ,
-J]A
-JbA
-0cA
-)t!
-)d 
-'tK
-'dJ
-'4I
- dC
-#tY
-#dX
-#4W
-'tO
-'dN
-'4M
-'h3
-#t-
-#d,
-`JD
-yJD
-AKD
-|&X
-d(,
-P3G
- 6G
-e6G
-p?G
-paG
-`cG
-%fG
-3rG
-`xG
-uxG
-'tm
-'dl
-'4k
 P2pl7
-(A
-0!I
-l!I
-Q#I
-|#I
-%&I
-`)I
-L8I
-m<I
-y<I
-pCI
-0DI
-sDI
-(x'
-U*O
-K1O
-03O
-B5O
-.AO
-pBO
-P P
-h!P
-P#P
-D'P
-%*P
-elP
-&4S
-'tg
-'df
-'4e
-'th
-'dg
-'4f
-B!Q
-&Q
-P,Q
-`HQ
-?IQ
-PJQ
-0KQ
-drQ
-IsQ
-IwQ
-.x5
-*h6
-&tw
-&dv
-&4u
-'tA
-c3R
- 8R
-98R
-%=R
-%d#
-#t'
-#d&
-#t+
-#d*
-&tE
-&dD
-&4C
-#t)
-#d(
-/)S
-C)S
-C/S
-<9S
-I9S
-`<S
- x(
-'tD
-'dC
-'4B
-'h)
-peT
-PnT
- vT
-'vT
-sxT
-6:U
-%;U
-0WU
-.YU
-!wV
-+yV
-zyV
-p}V
-38W
-6:W
-#<W
-\?W
-?EW
-ZFW
-oFW
-0UW
-bUW
-'t:
-'d9
-'tE
-'dD
-'4C
-(u
-pfX
-\gX
-PhX
- t#
- d"
-QrY
-"f
->Fr
->Zr
->lr
->n~
-w)Z
-`*Z
-:2Z
-W2Z
- =Z
-L=Z
-P5[
-=a[
-Qa[
- V\
-'t[
-'dZ
-'4X
-B']
-PP]
-MR]
-.S]
-V]]
-Jc]
-0e]
-qg]
--l]
-"p]
-mp]
-Pr]
-4t]
-`v]
-ox]
-pz]
-G}]
-'ts
-'dr
-'4q
-`Vb
-pic
-/jc
-'tW
-'dV
-'4U
-!ge
-&ge
-'xG
-7/f
-0'i
-i'i
-.}i
-'h 
-(T%
-"mm
-.?n
-!dE
-!4D
-M'o
-POr
-`Or
-mQr
-`Sr
-0Tr
-LTr
-VTr
-[rr
-'ta
-'d`
-%xJ
-!hK
-Y t
-D!t
-ZRt
-'tG
-'dF
-'4E
-!dD
-!4C
-0Vw
-TVw
-'t~
-'d}
- bz
-Puz
-pvz
-pE{
-p3|
-0B|
-aB|
-`C|
-.P|
-PZ|
-yZ|
-E{
-fH~
-qf~
-0g~
-Sg~
-hl~
- t~
-Gt~
-.x.
-&ti
-&dh
-&4f
-"xG
-!t*
-!d)
-(tB
-(dA
-#tA
- t4
- d3
-'te
-'dd
-'4c
-'to
-'dn
-'4m
-&tI
-&dH
-&4G
- 4A
-'t}
-'d|
-'hY
-'tS
-'dR
-'4P
-'tM
-'dL
-'4K
-'tU
-'dT
-'4R
-'d<
-THD
-&t?
-&d>
-!t"
-!d!
-'tY
-'dX
-'4W
- t2
- d1
- 4H
-P|V
- t-
- d,
-*h"
-&tO
-&dN
-&4M
-'tQ
-'dP
-'4O
- t%
-.x3
-*h4
-&tr
-&dq
-&4p
-'t_
-(M
-'tc
-'db
-'4a
-'4S
-'d~
-'tp
-'do
-'4n
-'tR
-'dQ
-'d'
-2d5
-*T4
-%t&
-%d%
-[tZ
-PTY
-YhK
-qhJ
-!t,
-!d+
-'ti
-'dh
-F,X
-F\X
-'h*
- t!
-'4b
-#tC
-#dB
-#4A
-40P
-4B|
-4DF
-4F:
-4H:
-4J:
-4L:
-%x3
-!h4
-'tk
-'dj
-'4h
-(m
-!d;
- d 
-'4z
-*hA
-4 J
-4"J
-4&J
-4(J
-4*J
-4,J
-4.J
-40J
-42J
-44J
-46J
-48J
-4:J
-4>j
-JB4
-b`>
-nd>
-4rX
-Xv4
-X~4
-ZJ
-'tw
-'dv
-'4u
-*dV
-"4U
-ht)
-'h>
-'tN
-'dM
-'4L
-'tJ
-'dI
-'4H
-#d'
-.xF
-*hG
-'t{
-'dz
-'4y
-%x%
-!h&
-#t?
-#d>
-.xA
-*hB
-/tJ
--tn
-(4s
-'h4
-#t:
-#d9
--t'
--d&
-'4Q
-(x 
- 4N
-#dx
-#4v
-'tF
-'dE
-'4D
-#xn
-(xX
- 4V
-P_7
